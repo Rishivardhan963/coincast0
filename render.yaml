@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: coincast-pulse
+    env: static
+    rootDir: coincast-pulse
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /ml/:path*
+        destination: http://coincast-ml/:path*
+  - type: web
+    name: coincast-ml
+    env: python
+    rootDir: ml_backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn fastapi_server:app --host 0.0.0.0 --port 10000
