@@ -1,0 +1,5 @@
+{
+  "root": "coincast-pulse",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
+}
