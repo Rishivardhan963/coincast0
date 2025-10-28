@@ -1,5 +1,5 @@
 const API_BASE_URL = "https://cryptopanic.com/api/developer/v2/posts/";
-const API_KEY = "8abe873a24e5f316c23274b7869ebebf12f2ae8b"; // TODO: move to env
+const API_KEY = (import.meta as any)?.env?.VITE_CRYPTOPANIC_API_KEY || "";
 
 export interface CryptoPanicPostRaw {
   id?: string | number;

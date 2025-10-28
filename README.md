@@ -63,17 +63,17 @@ The frontend is configured to call the backend at http://localhost:8000 (see src
 
 From coincast-pulse:
 - 
-pm run dev – start dev server
+pm run dev ï¿½ start dev server
 - 
-pm run build – build for production (outputs to dist/)
+pm run build ï¿½ build for production (outputs to dist/)
 - 
-pm run preview – preview production build
+pm run preview ï¿½ preview production build
 
 ## API Overview (Backend)
 
-- GET /health – service status and available timeframes
-- POST /predict – body: { "timeframe": "1d" | "1w" | "1m" | "3m" }
-- GET /predict/{timeframe} – alternative GET endpoint
+- GET /health ï¿½ service status and available timeframes
+- POST /predict ï¿½ body: { "timeframe": "1d" | "1w" | "1m" | "3m" }
+- GET /predict/{timeframe} ï¿½ alternative GET endpoint
 
 Typical response:
 `json

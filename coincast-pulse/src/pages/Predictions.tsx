@@ -43,6 +43,8 @@ const Predictions = () => {
 
   const handleCoinSelect = (coin: Coin) => {
     setSelectedCoin(coin);
+    // expose for mock price selection in MLApiService
+    (globalThis as any).__ML_SELECTED_COIN__ = coin;
     setCurrentStep("timeframe-selection");
   };
 

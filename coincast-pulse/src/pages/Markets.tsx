@@ -1,5 +1,6 @@
 import Layout from "@/components/Layout";
-import TradingViewWidget from "@/components/TradingViewWidget";
+import { lazy, Suspense } from "react";
+const TradingViewWidget = lazy(() => import("@/components/TradingViewWidget"));
 import MagicBento, { ParticleCard } from "@/components/MagicBento";
 import ShinyText from "@/components/ShinyText";
 
@@ -64,10 +65,12 @@ const Markets = () => {
                 enableMagnetism={true}
               >
                 <div className="card__content h-full w-full">
-                  <TradingViewWidget 
-                    symbol={crypto.symbol} 
-                    height="100%" 
-                  />
+                  <Suspense fallback={<div className="h-full w-full flex items-center justify-center text-white/80">Loading widget…</div>}>
+                    <TradingViewWidget 
+                      symbol={crypto.symbol} 
+                      height="100%" 
+                    />
+                  </Suspense>
                 </div>
               </ParticleCard>
             ))}

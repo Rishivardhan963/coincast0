@@ -45,6 +45,17 @@ bun build
 
 The built files will be in the `dist` directory and can be deployed to any static hosting service.
 
+#### Environment variables
+
+Create a `.env` in the project root with:
+
+```
+VITE_CRYPTOPANIC_API_KEY=your_key_here
+VITE_ML_API_BASE=https://your-ml-api.example.com
+```
+
+On Vercel, add these under Project Settings → Environment Variables.
+
 ## Features
 
 - Real-time cryptocurrency market data

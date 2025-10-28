@@ -1,8 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { BarChart3, Brain, TrendingUp, PieChart } from "lucide-react";
-import { useState } from "react";
+import { useState, lazy, Suspense } from "react";
 import Layout from "@/components/Layout";
-import TradingViewChart from "@/components/TradingViewChart";
+const TradingViewChart = lazy(() => import("@/components/TradingViewChart"));
 
 const Analyze = () => {
   const [activeTab, setActiveTab] = useState("volatility");
@@ -47,7 +47,9 @@ const Analyze = () => {
 
           {/* TradingView Advanced Chart */}
           <div className="animate-fade-in py-8">
-            <TradingViewChart heightVh={70} />
+            <Suspense fallback={<div className="h-[70vh] w-full flex items-center justify-center text-white/80">Loading chart…</div>}>
+              <TradingViewChart heightVh={70} />
+            </Suspense>
           </div>
         </div>
       </div>
