@@ -11,11 +11,11 @@ const Markets = () => {
       glowColor: "255, 255, 255"
     },
     {
-      symbol: "FOREXCOM:ETHUSD|1D",
+      symbol: "COINBASE:ETHUSD|1D",
       glowColor: "255, 255, 255"
     },
     {
-      symbol: "TRADENATION:SOLANA|1D",
+      symbol: "BINANCE:SOLUSDT|1D",
       glowColor: "255, 255, 255"
     },
     {
