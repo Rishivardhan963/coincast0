@@ -1,4 +1,4 @@
-# CoinCast
+# Trade Hub
 
 Navigate the complex world of cryptocurrency with precision and confidence. Advanced analytics for digital markets.
 

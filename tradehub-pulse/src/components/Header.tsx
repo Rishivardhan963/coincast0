@@ -12,14 +12,14 @@ const Header = () => {
 
   return (
     <header className="sticky top-4 z-50 flex items-center mx-4 lg:mx-8">
-      {/* Coincast Logo */}
+  {/* Trade Hub Logo */}
       <Link
         to="/"
         aria-label="Go to homepage"
         className="absolute left-4 lg:left-8 flex items-center gap-2 group select-none cursor-pointer z-10"
       >
-        <MetallicCircle size={34} className="drop-shadow-[0_0_6px_rgba(255,255,255,0.35)] transition-transform duration-300 group-hover:scale-[1.03]" />
-        <div className="coincast-logo transition-opacity duration-300 group-hover:opacity-90">Coincast</div>
+  <MetallicCircle size={34} className="drop-shadow-[0_0_6px_rgba(255,255,255,0.35)] transition-transform duration-300 group-hover:scale-[1.03]" />
+  <div className="tradehub-logo transition-opacity duration-300 group-hover:opacity-90">Trade Hub</div>
       </Link>
 
       {/* Navigation Pill - Centered */}

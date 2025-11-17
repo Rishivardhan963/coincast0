@@ -1,4 +1,4 @@
-# CoinCast
+# Trade Hub
 
 AI-powered cryptocurrency analytics and price prediction platform. This monorepo contains a React (Vite + TypeScript) frontend and a FastAPI-based ML backend.
 
@@ -9,7 +9,7 @@ AI-powered cryptocurrency analytics and price prediction platform. This monorepo
 ## Project Structure
 
 `
-CoinCast/
+TradeHub/
  coincast-pulse/      # React + Vite + TS frontend (UI, charts, news)
  ml_backend/          # FastAPI ML backend (data, models, API)
  dither-waves/        # (Optional) small CRA demo

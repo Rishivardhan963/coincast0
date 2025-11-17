@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: coincast-pulse
+    name: tradehub-pulse
     env: static
     rootDir: coincast-pulse
     buildCommand: npm install && npm run build
@@ -8,9 +8,9 @@ services:
     routes:
       - type: rewrite
         source: /ml/:path*
-        destination: http://coincast-ml/:path*
+        destination: http://tradehub-ml/:path*
   - type: web
-    name: coincast-ml
+    name: tradehub-ml
     env: python
     rootDir: ml_backend
     buildCommand: pip install -r requirements.txt
