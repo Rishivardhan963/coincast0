@@ -1,5 +1,5 @@
 import { NavLink, Link } from "react-router-dom";
-import MetallicCircle from "@/components/MetallicCircle";
+import MetallicCircle from "./MetallicCircle";
 
 const Header = () => {
   const navItems = [

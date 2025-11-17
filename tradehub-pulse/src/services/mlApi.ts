@@ -46,7 +46,9 @@ export class MLApiService {
       const id = toCoinGeckoId(coinName ?? 'bitcoin') || 'bitcoin';
       const live = await getUsdPrice(id);
       if (typeof live === 'number' && isFinite(live)) now = live;
-    } catch {}
+    } catch (e) {
+      console.debug('getMockPredictionWithLive: failed to fetch live price', e);
+    }
     const deltas: Record<string, number> = { '1d': 0.01, '1w': 0.03, '1m': 0.07, '3m': 0.12 };
     const delta = deltas[timeframe] ?? 0.02;
     const direction = Math.random() > 0.5 ? 1 : -1;

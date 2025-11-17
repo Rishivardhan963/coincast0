@@ -150,7 +150,7 @@ The frontend is already configured to connect to this backend. The React app wil
 
 2. **Start the Frontend** (in a separate terminal):
    ```bash
-   cd ../coincast-pulse
+   cd ../tradehub-pulse
    npm run dev
    ```
 

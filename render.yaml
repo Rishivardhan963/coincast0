@@ -2,7 +2,7 @@ services:
   - type: web
     name: tradehub-pulse
     env: static
-    rootDir: coincast-pulse
+    rootDir: tradehub-pulse
     buildCommand: npm install && npm run build
     staticPublishPath: dist
     routes:

@@ -2,9 +2,10 @@ import { useEffect, useRef } from 'react';
 
 interface TradingViewWidgetProps {
   symbol: string;
+  height?: string | number;
 }
 
-const TradingViewWidget = ({ symbol }: TradingViewWidgetProps) => {
+const TradingViewWidget = ({ symbol, height = "100%" }: TradingViewWidgetProps) => {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -25,13 +26,13 @@ const TradingViewWidget = ({ symbol }: TradingViewWidgetProps) => {
       "locale": "en",
       "width": "100%",
       "autosize": true,
-      "height": "100%"
+      "height": height
     });
 
     containerRef.current.innerHTML = '';
     containerRef.current.appendChild(script);
 
-  }, [symbol]);
+  }, [symbol, height]);
 
   return (
     <div className="tradingview-widget-container h-full w-full" ref={containerRef} key={symbol}>

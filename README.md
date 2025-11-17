@@ -10,7 +10,7 @@ AI-powered cryptocurrency analytics and price prediction platform. This monorepo
 
 `
 TradeHub/
- coincast-pulse/      # React + Vite + TS frontend (UI, charts, news)
+ tradehub-pulse/      # React + Vite + TS frontend (UI, charts, news)
  ml_backend/          # FastAPI ML backend (data, models, API)
  dither-waves/        # (Optional) small CRA demo
 `
@@ -45,7 +45,7 @@ python fastapi_server.py   # start API on http://localhost:8000
 Requirements: Node.js 18+
 
 `powershell
-cd coincast-pulse
+cd tradehub-pulse
 npm install
 npm run dev
 # App: http://localhost:5173
@@ -56,18 +56,15 @@ The frontend is configured to call the backend at http://localhost:8000 (see src
 ## Configuration
 
 - Backend CORS currently allows all origins for local dev. Restrict it before production (ml_backend/fastapi_server.py).
-- CryptoPanic API for news is configured in coincast-pulse/src/services/cryptoPanicApi.ts. Replace the API key there if needed.
-- If you want to change the ML API base URL, update coincast-pulse/src/services/mlApi.ts.
+- CryptoPanic API for news is configured in `tradehub-pulse/src/services/cryptoPanicApi.ts`. Replace the API key there if needed.
+- If you want to change the ML API base URL, update `tradehub-pulse/src/services/mlApi.ts`.
 
 ## Frontend Scripts
 
-From coincast-pulse:
-- 
-pm run dev � start dev server
-- 
-pm run build � build for production (outputs to dist/)
-- 
-pm run preview � preview production build
+From tradehub-pulse:
+- `npm run dev` — start dev server
+- `npm run build` — build for production (outputs to `dist/`)
+- `npm run preview` — preview production build
 
 ## API Overview (Backend)
 

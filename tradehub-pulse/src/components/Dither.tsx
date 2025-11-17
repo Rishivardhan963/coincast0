@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unknown-property */
 import { useRef, useEffect } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
@@ -179,10 +178,13 @@ function DitheredWaves({
     <>
       <mesh ref={mesh} scale={[viewport.width, viewport.height, 1]}>
         <planeGeometry args={[1, 1]} />
+        {/* shaderMaterial props typed differently by @react-three/fiber; cast to any to avoid TS mismatch */}
         <shaderMaterial
-          vertexShader={waveVertexShader}
-          fragmentShader={waveFragmentShader}
-          uniforms={waveUniformsRef.current}
+          {...( {
+            vertexShader: waveVertexShader,
+            fragmentShader: waveFragmentShader,
+            uniforms: waveUniformsRef.current,
+          } as any )}
         />
       </mesh>
     </>

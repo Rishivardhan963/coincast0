@@ -8,10 +8,11 @@ const TradingViewChart = ({ heightVh = 70 }: TradingViewChartProps) => {
   const containerRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-    if (!containerRef.current) return;
+    const current = containerRef.current;
+    if (!current) return;
 
     // Clear any previous widget
-    containerRef.current.innerHTML = "";
+    current.innerHTML = "";
 
     const widgetContainer = document.createElement("div");
     widgetContainer.className = "tradingview-widget-container__widget";
@@ -65,14 +66,14 @@ const TradingViewChart = ({ heightVh = 70 }: TradingViewChartProps) => {
     } as const;
     script.innerHTML = JSON.stringify(config);
 
-    containerRef.current.appendChild(widgetContainer);
-    containerRef.current.appendChild(copyright);
-    containerRef.current.appendChild(script);
+    current.appendChild(widgetContainer);
+    current.appendChild(copyright);
+    current.appendChild(script);
 
     return () => {
-      if (containerRef.current) containerRef.current.innerHTML = "";
+      current.innerHTML = "";
     };
-  }, []);
+  }, [heightVh]);
 
   return (
     <div
