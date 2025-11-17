@@ -4,7 +4,7 @@ AI-powered cryptocurrency analytics and price prediction platform. This monorepo
 
 ## Repository
 
-- GitHub: https://github.com/Arcanixhades0/Coincast
+- GitHub: https://github.com/Rishivardhan963/coincast0
 
 ## Project Structure
 
